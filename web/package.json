@@ -1,0 +1,15 @@
+{
+  "name": "shield-web",
+  "private": true,
+  "type": "module",
+  "description": "Shield on the web: a private, ad-free reader browser that runs on Vercel.",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "dev": "node dev.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@mozilla/readability": "^0.6.0",
+    "linkedom": "^0.18.12"
+  }
+}

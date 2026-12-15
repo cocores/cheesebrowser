@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Shield: read any website without ads, trackers or scripts. Pages are fetched by Shield, so sites never see you.">
+<title>Shield</title>
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<header id="bar">
+  <button id="back" class="icon" aria-label="Back"><svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg></button>
+  <button id="fwd" class="icon" aria-label="Forward"><svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg></button>
+  <button id="reload" class="icon" aria-label="Reload"><svg viewBox="0 0 24 24"><path d="M20 11a8 8 0 10-2.3 5.7M20 5v6h-6"/></svg></button>
+  <form id="addr" autocomplete="off">
+    <svg id="lock" viewBox="0 0 24 24" aria-hidden="true"></svg>
+    <input id="url" type="text" inputmode="url" enterkeyhint="go" spellcheck="false" autocapitalize="off" placeholder="Search or enter address" aria-label="Address">
+  </form>
+  <button id="report" class="icon" aria-label="Privacy report" title="Privacy report">
+    <svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path class="ck" d="M9 12l2 2 4-4"/></svg>
+    <span id="badge"></span>
+  </button>
+  <button id="burn" class="icon" aria-label="Erase browsing data" title="Erase browsing data">
+    <svg viewBox="0 0 24 24"><path d="M12 22c4 0 7-2.7 7-7 0-4-3-6-4-9-1 2-2 3-3.5 3.5C11 7 11 4 9 2c0 4-4 6.5-4 12 0 4.3 3 8 7 8z"/></svg>
+  </button>
+  <div id="prog"></div>
+</header>
+
+<div id="wrap">
+  <main id="view" tabindex="-1"></main>
+  <aside id="panel" hidden aria-label="Privacy report">
+    <div class="ph"><h1>Privacy report</h1><button id="closePanel" class="btn alt">Done</button></div>
+    <p class="small" id="pHost"></p>
+    <div class="stats">
+      <div><b id="sPage">0</b><span>Ads &amp; trackers blocked</span></div>
+      <div><b id="sScripts">0</b><span>Scripts removed</span></div>
+      <div><b id="sCookies">0</b><span>Cookies stopped</span></div>
+    </div>
+    <h2>Test an address</h2>
+    <p class="small">Checks a web address against the same <span id="ruleCount">63</span> rules as the Shield apps.</p>
+    <form id="tform" class="tester"><input id="tin" type="text" inputmode="url" spellcheck="false" autocapitalize="off" placeholder="e.g. ads.doubleclick.net" aria-label="Address to test"><button class="btn">Check</button></form>
+    <p id="tout" role="status"></p>
+    <h2>Blocked on this page</h2>
+    <div id="blockedList"></div>
+    <h2>Other sites the page wanted to contact</h2>
+    <div id="thirdList"></div>
+    <p class="small foot">Shield fetches pages on its server and never sends your cookies, IP address or browser details to the site. Images come through Shield too. Nothing you read is stored.</p>
+  </aside>
+</div>
+<div id="toast" role="status"></div>
+<script src="/app.js" type="module"></script>
+</body>
+</html>
