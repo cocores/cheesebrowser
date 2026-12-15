@@ -1,0 +1,11 @@
+{
+  "name": "shield",
+  "private": true,
+  "type": "module",
+  "description": "Shield. Vercel deploys the web version (web/) from here; see web/README.md.",
+  "engines": { "node": ">=22" },
+  "dependencies": {
+    "@mozilla/readability": "^0.6.0",
+    "linkedom": "^0.18.12"
+  }
+}

@@ -5,7 +5,7 @@ Shield as a website: a private, ad-free reader browser. You type an address. A V
 ## Deploy to Vercel
 
 1. In Vercel, choose **Add New → Project** and import this GitHub repo.
-2. Set **Root Directory** to `web`. Leave **Framework Preset** on **Other**. No build command or environment variables are needed.
+2. Leave **Framework Preset** on **Other**. **Root Directory** can be left blank (the repo root's `vercel.json` and `api/` point to `web/`) or set to `web`; both work. No environment variables are needed.
 3. Deploy.
 
 Or use the CLI from this folder: `npx vercel` (preview) or `npx vercel --prod`.
