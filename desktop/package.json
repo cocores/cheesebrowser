@@ -1,0 +1,25 @@
+{
+  "name": "shield-desktop",
+  "productName": "Shield",
+  "version": "0.1.0",
+  "description": "Shield for desktop: a private browser that blocks ads and trackers, forces HTTPS and keeps nothing on disk.",
+  "main": "src/main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "smoke": "electron test/smoke.js",
+    "dist": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^45.7.0",
+    "electron-builder": "^26.0.0"
+  },
+  "build": {
+    "appId": "app.shield.desktop",
+    "productName": "Shield",
+    "files": ["src/**/*", "package.json"],
+    "mac": { "category": "public.app-category.productivity", "target": "dmg" },
+    "win": { "target": "nsis" },
+    "linux": { "target": "AppImage", "category": "Network" }
+  }
+}

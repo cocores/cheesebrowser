@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; form-action 'self'">
+<title>New Tab</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#000);--field:light-dark(#f4f4f4,#161616);--ink:light-dark(#111,#f2f2f2);--mute:light-dark(#888,#777)}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;display:grid;place-items:center}
+main{width:min(560px,90vw);text-align:center;margin-top:-10vh}
+svg{width:44px;height:44px;fill:currentColor}
+h1{font-size:28px;font-weight:600;margin:10px 0 2px}
+p{color:var(--mute);margin:0 0 28px;font-size:14px}
+input{width:100%;height:50px;border:0;border-radius:25px;padding:0 22px;background:var(--field);color:var(--ink);font:inherit;outline:none;box-sizing:border-box}
+input:focus{outline:2px solid var(--ink)}
+ul{list-style:none;padding:0;margin:36px 0 0;display:flex;gap:28px;justify-content:center;color:var(--mute);font-size:13px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<main>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg>
+  <h1>Shield</h1>
+  <p>Private. Encrypted. No ads.</p>
+  <form method="get" action="start.html"><input name="q" type="text" placeholder="Search or enter a website" aria-label="Search or enter a website" autocomplete="off" spellcheck="false"></form>
+  <ul><li>Ads and trackers blocked</li><li>HTTPS only</li><li>Nothing saved to disk</li></ul>
+</main>
+</body>
+</html>
